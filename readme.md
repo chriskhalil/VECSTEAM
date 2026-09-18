@@ -1,4 +1,4 @@
-# 🎬 VEC-STREAM: Production-Grade Media Recommendation Engine
+# 🎬Lodestar: Semantic Recommendation Engine
 
 >Recommendation engines power retention at Netflix, Spotify, and Anghami. This project addresses their core challenges from scratch, semantic content understanding, personalized ranking, cold-start handling, and automated content tagging.
 
